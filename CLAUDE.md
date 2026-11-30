@@ -55,13 +55,12 @@ assets/
 | 이상 탐지 | 코코넛사일로 | private | PoC, 데모 GIF |
 | 매칭 플랫폼 | 가이온 | - | |
 
-## 사이드 프로젝트 (7개, 모두 Claude Code)
+## 사이드 프로젝트 (6개, 모두 Claude Code)
 | 프로젝트 | GitHub | 기술 |
 |---------|--------|------|
 | MCP 데스크탑 클라이언트 | kangnam-client | Tauri, Rust |
 | AutoShorts (AI 숏폼) | AutoShorts | Python, Veo 3.1 |
 | What Health | what_health | Swift, Rust |
-| 달결 (AI 사주·타로) | private | Rust, Swift |
 | Quorum (멀티에이전트) | 미등록 | Rust, Next.js, Tauri |
 | Game NPC with LLM | Game-NPC-with-LLM | Python, RL |
 | Story Writer | multi_agent_storywriter | Python, LangGraph |

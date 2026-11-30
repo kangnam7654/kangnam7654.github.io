@@ -19,7 +19,7 @@ AXE = Path(os.environ.get('PORTFOLIO_AXE_PATH', '/Users/kangnam/.hermes/cache/sc
 SCREEN = SCRATCH / 'screenshots'
 SCREEN.mkdir(parents=True, exist_ok=True)
 WIDTHS = (320, 359, 360, 375, 390, 650, 651, 768, 799, 800, 1023, 1024, 1099, 1100, 1101, 1440, 1699, 1700, 1701)
-ALLOWED = {'ue5-mcp','ai-assessment','story-writer','dalgyeol','contact'}
+ALLOWED = {'ue5-mcp','ai-assessment','story-writer','contact'}
 
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, format, *args):
@@ -88,7 +88,7 @@ try:
                     verify(page.locator('body').get_attribute('data-ab-variant')==variant,f'{variant}: body contract')
                     verify(page.locator('link[rel=canonical]').get_attribute('href')=='https://kangnam7654.github.io/',f'{variant}: canonical')
                     verify(page.locator('meta[name=robots]').get_attribute('content')=='index,follow',f'{variant}: published indexing policy')
-                    verify(page.locator('[data-case]').evaluate_all('(es)=>es.map(e=>e.dataset.case)')==['ue5-mcp','ai-assessment','story-writer','dalgyeol'],f'{variant}: case order')
+                    verify(page.locator('[data-case]').evaluate_all('(es)=>es.map(e=>e.dataset.case)')==['ue5-mcp','ai-assessment','story-writer'],f'{variant}: case order')
                     verify(not page.locator('img[src*=ai-assessment-head]').count(),f'{variant}: prohibited image')
                     if width == 375:
                         shared[variant] = page.locator('[data-shared-content]').inner_text()
@@ -129,7 +129,7 @@ try:
                         verify(not violations,f'{variant} {width}: axe {violations}')
                         page.evaluate('scrollTo(0,0)')
                         page.locator('#dp-main').blur()
-                        for label,selector in [('hero','.dp-hero'),('intro','.dp-intro'),('unreal','.dp-unreal'),('assessment','.dp-assessment'),('writer','.dp-writer'),('dalgyeol','.dp-dalgyeol'),('contact','.dp-contact')]:
+                        for label,selector in [('hero','.dp-hero'),('intro','.dp-intro'),('unreal','.dp-unreal'),('assessment','.dp-assessment'),('writer','.dp-writer'),('contact','.dp-contact')]:
                             locator=page.locator(selector)
                             # Normal viewport captures avoid Chrome's beyond-viewport
                             # repaint of an offscreen transformed fixed skip link.

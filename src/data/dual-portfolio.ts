@@ -2,7 +2,7 @@ import { getProjectData } from "../i18n/data/projects";
 
 export const portfolioVariants = ["type", "objects"] as const;
 export type PortfolioVariant = (typeof portfolioVariants)[number];
-export type PortfolioCaseSlug = "ue5-mcp" | "ai-assessment" | "story-writer" | "dalgyeol";
+export type PortfolioCaseSlug = "ue5-mcp" | "ai-assessment" | "story-writer";
 
 interface PortfolioCase {
   slug: PortfolioCaseSlug;
@@ -44,7 +44,7 @@ export const dualPortfolio = {
     title: "회사에서 맡은 일과 개인적으로 만드는 것",
     paragraphs: [
       "언리얼 에디터를 자연어로 다루는 도구를 만들고, 학생의 영어 발표를 평가하는 모델을 배포·운영했습니다.",
-      "음성·비전 모델과 개발 도구, 그리고 개인적으로 만드는 앱을 함께 담았습니다.",
+      "음성·비전 모델과 개발 도구, 그리고 개인 프로젝트를 함께 담았습니다.",
     ],
   },
   hero: {
@@ -122,25 +122,6 @@ export const dualPortfolio = {
         height: 686,
         alt: "아이디어 입력란과 스토리 초안, 검수 피드백이 보이는 Story Writer 개발 화면",
         caption: "요청 분석, 초안, 검수 피드백을 보여 주는 개발 UI. 글은 예시입니다. 화면을 누르면 크게 볼 수 있습니다.",
-      },
-    },
-    {
-      slug: "dalgyeol",
-      title: "달결",
-      context: "개인 프로젝트",
-      period: "Rust · Swift",
-      scope: "개발 중인 iOS 앱",
-      paragraphs: [
-        "사주·타로와 AI 상담을 담은 iOS 앱입니다. 사주 계산은 LLM이 아닌 Rust 규칙 엔진으로 처리하고, 상담 대화에는 LLM을 연결했습니다.",
-      ],
-      qualification: "개발 중인 화면을 소개합니다. 출시, 실사용자 확보나 상담 품질이 검증되었다는 의미는 아닙니다.",
-      detail: { href: "/projects/dalgyeol/", label: "앱 구현 살펴보기" },
-      image: {
-        src: "/images/notebook/dalgyeol-home.webp",
-        width: 393,
-        height: 1200,
-        alt: "오늘의 운세와 카테고리별 운세를 보여 주는 보라색 달결 홈 화면",
-        caption: "개발 중인 홈 화면 일부. 화면을 누르면 전체를 볼 수 있습니다.",
       },
     },
   ] satisfies readonly PortfolioCase[],

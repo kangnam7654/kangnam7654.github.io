@@ -8,7 +8,7 @@ const { variant } = Astro.props;
 const isType = variant === "type";
 const otherVariant = isType ? "objects" : "type";
 const otherLabel = isType ? "오브젝트 화면" : "타이포그래피 화면";
-const [unreal, assessment, writer, dalgyeol] = content.cases;
+const [unreal, assessment, writer] = content.cases;
 ---
 
 <a class="ad-skip" href="#dp-main">본문으로 건너뛰기</a>
@@ -83,7 +83,6 @@ const [unreal, assessment, writer, dalgyeol] = content.cases;
             <a href="#case-ue5-mcp">언리얼 도구 <span aria-hidden="true">↓</span></a>
             <a href="#case-ai-assessment">영어 발표 평가 <span aria-hidden="true">↓</span></a>
             <a href="#case-story-writer">Story Writer <span aria-hidden="true">↓</span></a>
-            <a href="#case-dalgyeol">달결 <span aria-hidden="true">↓</span></a>
           </nav>
         </div>
       </section>
@@ -150,27 +149,6 @@ const [unreal, assessment, writer, dalgyeol] = content.cases;
               <img src={writer.image.src} width={writer.image.width} height={writer.image.height} alt={writer.image.alt} sizes="(min-width: 1100px) 800px, (min-width: 800px) 62vw, calc(100vw - 44px)" loading="lazy" decoding="async" />
             </a>
             <figcaption>{writer.image.caption}</figcaption>
-          </figure>
-        </div>
-      </article>
-
-      <article class="dp-dalgyeol dp-case" id="case-dalgyeol" aria-labelledby="dp-dalgyeol-title" data-case="dalgyeol">
-        <div class="dp-shell dp-dalgyeol-layout">
-          <div class="dp-case-copy dp-dalgyeol-copy">
-            <p class="dp-context">{dalgyeol.context}<span>{dalgyeol.period}</span></p>
-            <h2 id="dp-dalgyeol-title">{dalgyeol.title}</h2>
-            <p class="dp-scope">{dalgyeol.scope}</p>
-            {dalgyeol.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
-            <p class="dp-qualification">{dalgyeol.qualification}</p>
-            <div class="dp-case-links"><a href={dalgyeol.detail.href} data-ab-goal="project_open" data-ab-target={dalgyeol.slug}>{dalgyeol.detail.label}</a></div>
-          </div>
-          <figure class="dp-dalgyeol-figure">
-            <div class="dp-app-stage">
-              <a class="dp-media-link dp-app-crop" href={dalgyeol.image.src} aria-label="달결 개발 중인 홈 화면 전체 보기">
-                <img src={dalgyeol.image.src} width={dalgyeol.image.width} height={dalgyeol.image.height} alt={dalgyeol.image.alt} sizes="(min-width: 800px) 240px, 200px" loading="lazy" decoding="async" />
-              </a>
-            </div>
-            <figcaption>{dalgyeol.image.caption}</figcaption>
           </figure>
         </div>
       </article>

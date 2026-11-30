@@ -25,7 +25,6 @@ export const projectSlugs = [
   "kangnam-client",
   "auto-shorts",
   "what-health",
-  "dalgyeol",
   "game-npc",
   "story-writer",
 ] as const;
@@ -601,75 +600,6 @@ const projectsData: Record<string, Record<Locale, ProjectData>> = {
 <p>LLMがフィットネスコーチとなり、パーソナライズされたトレーニングスケジュールを管理するアプリです。</p>
 <h2>技術スタック</h2>
 <ul><li><strong>Frontend</strong>: Swift (iOS)</li><li><strong>Backend</strong>: Rust</li><li><strong>AI</strong>: LLM</li></ul>`,
-    },
-  },
-
-  "dalgyeol": {
-    ko: {
-      title: "달결 — AI 사주·타로",
-      company: "개인 프로젝트",
-      period: "2026.03 ~",
-      role: "풀스택 개발",
-      tags: ["Rust", "Swift", "LLM", "iOS"],
-      sideProject: true,
-      claudeCode: true,
-      contentHtml: `<h2>개요</h2>
-<p>사주와 타로를 결합한 AI 운세 상담 iOS 앱입니다. 규칙 기반 사주 엔진(순수 Rust, LLM 비의존)으로 운세를 생성하고, 멀티 LLM 프로바이더를 활용한 AI 상담사가 실시간 채팅 상담을 제공합니다. 서비스 출시 예정입니다.</p>
-<h2>주요 구현</h2>
-<ul><li>순수 Rust 사주 계산 엔진 (외부 API 의존 없음, ~1,100줄)</li><li>AES-256-GCM 개인정보 암호화</li><li>StoreKit 2 인앱결제 + 포인트 경제 시스템</li><li>실시간 WebSocket AI 상담 + PII 마스킹</li></ul>
-<h2>기술 스택</h2>
-<ul><li><strong>Backend</strong>: Rust (Axum, Tokio), PostgreSQL, Fly.io</li><li><strong>iOS</strong>: SwiftUI (iOS 17+), StoreKit 2, Sign in with Apple</li><li><strong>AI</strong>: 멀티 LLM (Claude, GPT, Gemini)</li></ul>
-<h2>규모</h2>
-<ul><li>Backend Rust 5,000줄+, iOS Swift 8,000줄+</li><li>설계문서 7개, 마이그레이션 15개</li></ul>
-<h2>스크린샷</h2>
-<div style="display:flex;gap:16px;flex-wrap:wrap;">
-<img src="/images/projects/dalgyeol-daily-fortune.png" alt="오늘의 운세" style="width:240px;border-radius:12px;" />
-<img src="/images/projects/dalgyeol-fortune-detail.png" alt="월운 상세" style="width:240px;border-radius:12px;" />
-</div>`,
-    },
-    en: {
-      title: "Dalgyeol — AI Fortune & Tarot",
-      company: "Side Project",
-      period: "2026.03 ~",
-      role: "Full-stack Developer",
-      tags: ["Rust", "Swift", "LLM", "iOS"],
-      sideProject: true,
-      claudeCode: true,
-      contentHtml: `<h2>Overview</h2>
-<p>An iOS app combining Saju (Korean fortune-telling) and Tarot for AI-powered fortune consultation. Generates fortunes using a rule-based Saju engine (pure Rust, no LLM dependency), and an AI counselor powered by multiple LLM providers offers real-time chat consultations. Launch planned.</p>
-<h2>Key Implementation</h2>
-<ul><li>Pure Rust Saju calculation engine (no external API dependency, ~1,100 lines)</li><li>AES-256-GCM personal data encryption</li><li>StoreKit 2 in-app purchases + point economy system</li><li>Real-time WebSocket AI consultation + PII masking</li></ul>
-<h2>Tech Stack</h2>
-<ul><li><strong>Backend</strong>: Rust (Axum, Tokio), PostgreSQL, Fly.io</li><li><strong>iOS</strong>: SwiftUI (iOS 17+), StoreKit 2, Sign in with Apple</li><li><strong>AI</strong>: Multi LLM (Claude, GPT, Gemini)</li></ul>
-<h2>Scale</h2>
-<ul><li>Backend Rust 5,000+ lines, iOS Swift 8,000+ lines</li><li>7 design documents, 15 migrations</li></ul>
-<h2>Screenshots</h2>
-<div style="display:flex;gap:16px;flex-wrap:wrap;">
-<img src="/images/projects/dalgyeol-daily-fortune.png" alt="Daily Fortune" style="width:240px;border-radius:12px;" />
-<img src="/images/projects/dalgyeol-fortune-detail.png" alt="Monthly Fortune Detail" style="width:240px;border-radius:12px;" />
-</div>`,
-    },
-    ja: {
-      title: "ダルギョル — AI四柱推命・タロット",
-      company: "個人プロジェクト",
-      period: "2026.03 ~",
-      role: "フルスタック開発",
-      tags: ["Rust", "Swift", "LLM", "iOS"],
-      sideProject: true,
-      claudeCode: true,
-      contentHtml: `<h2>概要</h2>
-<p>四柱推命とタロットを組み合わせたAI運勢相談iOSアプリです。ルールベースの四柱推命エンジン（純粋Rust、LLM非依存）で運勢を生成し、マルチLLMプロバイダーを活用したAIカウンセラーがリアルタイムチャット相談を提供します。サービスリリース予定です。</p>
-<h2>主要実装</h2>
-<ul><li>純粋Rust四柱推命計算エンジン（外部API依存なし、約1,100行）</li><li>AES-256-GCM個人情報暗号化</li><li>StoreKit 2アプリ内課金 + ポイントエコノミーシステム</li><li>リアルタイムWebSocket AIカウンセリング + PIIマスキング</li></ul>
-<h2>技術スタック</h2>
-<ul><li><strong>Backend</strong>: Rust (Axum, Tokio), PostgreSQL, Fly.io</li><li><strong>iOS</strong>: SwiftUI (iOS 17+), StoreKit 2, Sign in with Apple</li><li><strong>AI</strong>: マルチLLM (Claude, GPT, Gemini)</li></ul>
-<h2>規模</h2>
-<ul><li>Backend Rust 5,000行+、iOS Swift 8,000行+</li><li>設計文書7件、マイグレーション15件</li></ul>
-<h2>スクリーンショット</h2>
-<div style="display:flex;gap:16px;flex-wrap:wrap;">
-<img src="/images/projects/dalgyeol-daily-fortune.png" alt="今日の運勢" style="width:240px;border-radius:12px;" />
-<img src="/images/projects/dalgyeol-fortune-detail.png" alt="月運詳細" style="width:240px;border-radius:12px;" />
-</div>`,
     },
   },
 

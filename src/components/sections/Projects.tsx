@@ -109,17 +109,6 @@ const projectsData: Record<Locale, Project[]> = {
       claudeCode: true,
     },
     {
-      title: "달결 — AI 사주·타로",
-      description:
-        "사주·타로 기반 AI 운세 상담 iOS 앱. 서비스 출시 예정",
-      tags: ["Rust", "Swift", "LLM", "iOS"],
-      company: "개인 프로젝트",
-      href: "/projects/dalgyeol",
-      sideProject: true,
-      claudeCode: true,
-      thumbnail: "/images/projects/dalgyeol-home.png",
-    },
-    {
       title: "Game NPC with LLM",
       description:
         "강화학습으로 퀘스트를 수행하고, LLM 기반 NPC와 대화하는 게임",
@@ -237,17 +226,6 @@ const projectsData: Record<Locale, Project[]> = {
       claudeCode: true,
     },
     {
-      title: "Dalgyeol — AI Fortune Telling",
-      description:
-        "AI fortune consultation iOS app based on Korean fortune telling and tarot. Service launch planned",
-      tags: ["Rust", "Swift", "LLM", "iOS"],
-      company: "Personal Project",
-      href: "/projects/dalgyeol",
-      sideProject: true,
-      claudeCode: true,
-      thumbnail: "/images/projects/dalgyeol-home.png",
-    },
-    {
       title: "Game NPC with LLM",
       description:
         "Game where RL agent completes quests and players converse with LLM-based NPCs",
@@ -363,17 +341,6 @@ const projectsData: Record<Locale, Project[]> = {
       github: "https://github.com/kangnam7654/kangnam-client",
       sideProject: true,
       claudeCode: true,
-    },
-    {
-      title: "ダルギョル — AI占い",
-      description:
-        "四柱推命・タロットベースのAI運勢相談iOSアプリ。サービスリリース予定",
-      tags: ["Rust", "Swift", "LLM", "iOS"],
-      company: "個人プロジェクト",
-      href: "/projects/dalgyeol",
-      sideProject: true,
-      claudeCode: true,
-      thumbnail: "/images/projects/dalgyeol-home.png",
     },
     {
       title: "Game NPC with LLM",

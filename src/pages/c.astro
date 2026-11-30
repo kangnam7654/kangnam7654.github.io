@@ -18,7 +18,7 @@ const canonical = new URL("/", Astro.site ?? "https://kangnam7654.github.io").hr
     <meta name="theme-color" content="#f8fafc" />
     <meta
       name="description"
-      content="AI 엔지니어 김강남의 작업. 언리얼 엔진 MCP 도구, 영어 발표 평가 시스템, 개인적으로 만드는 앱과 로컬 LLM 도구를 소개합니다."
+      content="AI 엔지니어 김강남의 작업. 언리얼 엔진 MCP 도구, 영어 발표 평가 시스템과 개인적으로 만드는 로컬 LLM 도구를 소개합니다."
     />
     <link rel="canonical" href={canonical} />
     <title>김강남 — AI 엔지니어 · 포트폴리오 C 시안</title>
@@ -138,7 +138,7 @@ const canonical = new URL("/", Astro.site ?? "https://kangnam7654.github.io").hr
       <section class="nc-shell nc-personal" id="nc-personal" aria-labelledby="nc-personal-title">
         <header class="nc-personal-heading">
           <h2 id="nc-personal-title">개인적으로 만드는 것</h2>
-          <p>앱 화면부터 로컬 LLM 도구까지, 회사 프로젝트 밖의 작업입니다.</p>
+          <p>로컬 LLM으로 만드는 글쓰기 도구처럼, 회사 프로젝트 밖의 작업입니다.</p>
         </header>
         <div class="nc-personal-layout">
           <article class="nc-writer" aria-labelledby="nc-writer-title">
@@ -165,32 +165,6 @@ const canonical = new URL("/", Astro.site ?? "https://kangnam7654.github.io").hr
               <a href="/projects/story-writer/">작동 방식 <span aria-hidden="true">→</span></a>
               <a href={writer.github}>GitHub <span aria-hidden="true">↗</span></a>
             </div>
-          </article>
-          <article class="nc-dalgyeol" aria-labelledby="nc-dalgyeol-title">
-            <div class="nc-dalgyeol-copy">
-              <p class="nc-context">Rust · Swift · 개발 중</p>
-              <h3 id="nc-dalgyeol-title">달결</h3>
-              <p>
-                사주·타로와 AI 상담을 담은 iOS 앱입니다.
-                사주 계산은 LLM이 아닌 Rust 규칙 엔진으로 처리하고,
-                상담 대화에는 LLM을 연결했습니다.
-              </p>
-              <a class="nc-text-link" href="/projects/dalgyeol/">앱 구현 살펴보기 <span aria-hidden="true">→</span></a>
-            </div>
-            <figure>
-              <a class="nc-image-link nc-app-crop" href="/images/notebook/dalgyeol-home.webp" aria-label="달결 개발 중인 홈 화면 전체 보기">
-                <img
-                  src="/images/notebook/dalgyeol-home.webp"
-                  width="393"
-                  height="1200"
-                  sizes="(min-width: 900px) 180px, 160px"
-                  alt="오늘의 운세와 카테고리별 운세를 보여 주는 보라색 달결 홈 화면"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-              <figcaption>개발 중인 홈 화면 일부.<br />누르면 전체를 볼 수 있습니다.</figcaption>
-            </figure>
           </article>
         </div>
       </section>

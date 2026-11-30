@@ -64,7 +64,6 @@ export const ui = {
     "nav.project.kangnamClient": "MCP 클라이언트",
     "nav.project.autoShorts": "Shorts 자동화",
     "nav.project.whatHealth": "What Health",
-    "nav.project.dalgyeol": "달결",
     "nav.project.gameNpc": "Game NPC",
     "nav.project.storyWriter": "Story Writer",
 
@@ -143,7 +142,6 @@ export const ui = {
     "nav.project.kangnamClient": "MCP Client",
     "nav.project.autoShorts": "AutoShorts",
     "nav.project.whatHealth": "What Health",
-    "nav.project.dalgyeol": "Dalgyeol",
     "nav.project.gameNpc": "Game NPC",
     "nav.project.storyWriter": "Story Writer",
 
@@ -222,7 +220,6 @@ export const ui = {
     "nav.project.kangnamClient": "MCPクライアント",
     "nav.project.autoShorts": "AutoShorts",
     "nav.project.whatHealth": "What Health",
-    "nav.project.dalgyeol": "ダルギョル",
     "nav.project.gameNpc": "Game NPC",
     "nav.project.storyWriter": "Story Writer",
 
