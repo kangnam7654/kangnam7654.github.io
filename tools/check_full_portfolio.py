@@ -162,7 +162,7 @@ try:
                 verify(page.locator('a[data-ab-goal=contact_open]').first.is_visible(),f'{variant}: no-JS contact')
                 verify(page.locator('a[data-ab-target=ue5-mcp]').first.is_visible(),f'{variant}: no-JS work')
                 verify(page.locator('#dp-unreal-replay').is_hidden(),f'{variant}: no-JS replay hidden')
-                verify(page.locator('[data-case]').count()==4,f'{variant}: no-JS cases')
+                verify(page.locator('[data-case]').count()==3,f'{variant}: no-JS cases')
                 if variant=='objects':
                     verify(page.locator('#dp-arrange').is_hidden(),f'{variant}: no-JS arrange hidden')
                     verify(page.locator('.ad-object').count()==3,f'{variant}: no-JS art')

@@ -149,3 +149,20 @@ recorded. Studio-v1 accepted navigation overrides and the live-ab directions
 allowance are unchanged. Earlier baseline bytes remain in Git history. Checks
 write their reports into these folders; restore those report files after a QA
 run instead of committing machine-local paths.
+
+## Dalgyeol project removal (2026-11-30)
+
+Owner decision on 2026-11-30: the Dalgyeol app is no longer shown on the site.
+Do not re-add its pages, cards, links or screenshots without a new owner decision.
+
+- Removed the `/projects/dalgyeol/` detail pages (ko/en/ja), its project cards,
+  the sidebar navigation link and labels, the home case (both variants), the
+  design study C card and the four Dalgyeol screenshots.
+- The home now presents three cases: Unreal MCP, the assessment system and
+  Story Writer. `tools/check_full_portfolio.py` and `tools/check_home_release.py`
+  expect those three cases; `notebook-c/asset-provenance.json` no longer lists
+  the deleted screenshot.
+- `studio-v1/accepted-maintenance.json` now pins the commit that removed the
+  Navbar link (recorded under `amendments`); the other two PR #1 overrides are
+  byte-identical. Preservation baselines were re-recorded only for the files and
+  routes this removal changed or deleted. History was not rewritten.

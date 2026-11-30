@@ -1,10 +1,18 @@
 {
-  "commit": "13862890ee286560aa18a30ba38a8dfb983a09f3",
+  "commit": "6dcbf7a5090d5f7ae1a26ea0f6fa359794ca6621",
   "source_pr": "https://github.com/kangnam7654/kangnam7654.github.io/pull/1",
   "reason": "Independently tested original-A navigation/contrast maintenance, not B design edits",
   "expected_overrides": {
-    "src/components/layout/Navbar.astro": "f1ce200854a1915580ece164c55dfa056cc88ec3b01dee91ef87f1875e6b46f3",
+    "src/components/layout/Navbar.astro": "0db459f5e60e0ef42bd957c9fe2d5e44ea90b6bdbc7e28c15451272d8c172a29",
     "src/components/ui/FloatingControls.astro": "e308e79f3464f9fd05fdd128088a669393d2557a75f3eededf015ef1fa4e119b",
     "src/styles/global.css": "e65995f00a695f3614e102b6df28dd0d91809f9419e3aef58bda3d80ec6c3005"
-  }
+  },
+  "amendments": [
+    {
+      "date": "2026-11-30",
+      "commit": "6dcbf7a5090d5f7ae1a26ea0f6fa359794ca6621",
+      "file": "src/components/layout/Navbar.astro",
+      "change": "Owner-approved removal of the Dalgyeol project link; the other two overrides are unchanged since PR #1."
+    }
+  ]
 }
