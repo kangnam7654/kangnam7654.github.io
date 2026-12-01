@@ -162,6 +162,8 @@ Do not re-add its pages, cards, links or screenshots without a new owner decisio
   Story Writer. `tools/check_full_portfolio.py` and `tools/check_home_release.py`
   expect those three cases; `notebook-c/asset-provenance.json` no longer lists
   the deleted screenshot.
+- 2026-12-01: the AutoShorts overview (ko/en/ja) no longer says it was built
+  to market a fortune-telling app; the rest of the description is unchanged.
 - `studio-v1/accepted-maintenance.json` now pins the commit that removed the
   Navbar link (recorded under `amendments`); the other two PR #1 overrides are
   byte-identical. Preservation baselines were re-recorded only for the files and

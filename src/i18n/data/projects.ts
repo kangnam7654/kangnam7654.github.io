@@ -524,7 +524,7 @@ const projectsData: Record<string, Record<Locale, ProjectData>> = {
       sideProject: true,
       claudeCode: true,
       contentHtml: `<h2>개요</h2>
-<p>AI 사주 앱 마케팅을 위해 영상 생성부터 YouTube 업로드까지 자동화하는 숏폼 제작 CLI입니다. Veo 3.1으로 영상을 생성하고, Whisper로 자막을 추출한 뒤 LLM 보정, 얼굴 인식 크롭, BGM 믹싱을 거쳐 업로드합니다.</p>
+<p>영상 생성부터 YouTube 업로드까지 자동화하는 숏폼 제작 CLI입니다. Veo 3.1로 영상을 생성하고, Whisper로 자막을 추출한 뒤 LLM 보정, 얼굴 인식 크롭, BGM 믹싱을 거쳐 업로드합니다.</p>
 <h2>기술 스택</h2>
 <ul><li><strong>영상 생성</strong>: Google Veo 3.1</li><li><strong>음성 인식</strong>: MLX Whisper</li><li><strong>영상 후처리</strong>: FFmpeg, MoviePy, OpenCV</li><li><strong>아티팩트 제거</strong>: EasyOCR + LaMa Inpainting</li><li><strong>음원 분리</strong>: Demucs</li><li><strong>업로드</strong>: YouTube API (OAuth2)</li><li><strong>테스트</strong>: pytest (397 tests, 91% coverage)</li></ul>`,
     },
@@ -538,7 +538,7 @@ const projectsData: Record<string, Record<Locale, ProjectData>> = {
       sideProject: true,
       claudeCode: true,
       contentHtml: `<h2>Overview</h2>
-<p>A short-form video production CLI that automates everything from video generation to YouTube upload for marketing an AI fortune-telling app. Generates videos with Veo 3.1, extracts subtitles with Whisper, then applies LLM correction, face-detection cropping, BGM mixing, and uploads.</p>
+<p>A short-form video production CLI that automates everything from video generation to YouTube upload. Generates videos with Veo 3.1, extracts subtitles with Whisper, then applies LLM correction, face-detection cropping, BGM mixing, and uploads.</p>
 <h2>Tech Stack</h2>
 <ul><li><strong>Video Generation</strong>: Google Veo 3.1</li><li><strong>Speech Recognition</strong>: MLX Whisper</li><li><strong>Video Post-processing</strong>: FFmpeg, MoviePy, OpenCV</li><li><strong>Artifact Removal</strong>: EasyOCR + LaMa Inpainting</li><li><strong>Audio Separation</strong>: Demucs</li><li><strong>Upload</strong>: YouTube API (OAuth2)</li><li><strong>Testing</strong>: pytest (397 tests, 91% coverage)</li></ul>`,
     },
@@ -552,7 +552,7 @@ const projectsData: Record<string, Record<Locale, ProjectData>> = {
       sideProject: true,
       claudeCode: true,
       contentHtml: `<h2>概要</h2>
-<p>AI四柱推命アプリのマーケティングのため、動画生成からYouTubeアップロードまでを自動化するショート動画制作CLIです。Veo 3.1で動画を生成し、Whisperで字幕を抽出した後、LLM補正、顔認識クロップ、BGMミキシングを経てアップロードします。</p>
+<p>動画生成からYouTubeアップロードまでを自動化するショート動画制作CLIです。Veo 3.1で動画を生成し、Whisperで字幕を抽出した後、LLM補正、顔認識クロップ、BGMミキシングを経てアップロードします。</p>
 <h2>技術スタック</h2>
 <ul><li><strong>動画生成</strong>: Google Veo 3.1</li><li><strong>音声認識</strong>: MLX Whisper</li><li><strong>動画後処理</strong>: FFmpeg, MoviePy, OpenCV</li><li><strong>アーティファクト除去</strong>: EasyOCR + LaMa Inpainting</li><li><strong>音源分離</strong>: Demucs</li><li><strong>アップロード</strong>: YouTube API (OAuth2)</li><li><strong>テスト</strong>: pytest (397 tests, 91% coverage)</li></ul>`,
     },

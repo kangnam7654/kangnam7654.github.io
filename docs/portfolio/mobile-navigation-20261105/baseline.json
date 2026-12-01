@@ -78,7 +78,7 @@
     "src/i18n/data/about.ts": "45eebc3bbba3db0824c32fbd7fb77c132a0940025215969064ca17318d77c363",
     "src/i18n/data/education.ts": "23a69a9be891f15157a9a6a15bbf33d5bd85ec2da8d05bce3616117fd37e0374",
     "src/i18n/data/experience.ts": "9a3ba4f4c49a66df4160d754fbc0aee778975029e43a2d56c15d080639b32069",
-    "src/i18n/data/projects.ts": "ee30c393ae036d643644515fbe37e591fecac31cd2aaaf433d642611fb066519",
+    "src/i18n/data/projects.ts": "e4465692f63d645654ba76674558df13372581ff30ff5c13760d83cf04347c06",
     "src/i18n/ui.ts": "f42c3580796593e147685ffb5b0e476a5a95cbd98c427a32c9fbea754d5cbf77",
     "src/i18n/utils.ts": "72f4323ac5f6e2217442a4aaff139c1020e10d90a848a0e5ad58accff1a9be96",
     "src/layouts/BaseLayout.astro": "f8557c4d2867f11cf24b4411ca551e77c48aac7a4b70029cea735b33aaca1fb9",
