@@ -107,6 +107,7 @@ const [unreal, assessment, writer] = content.cases;
             <div class="dp-case-copy dp-unreal-copy">
               <p class="dp-scope">{unreal.scope}</p>
               {unreal.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+              {unreal.codeUpdate && <p>{unreal.codeUpdate.text} <a href={unreal.codeUpdate.href}>{unreal.codeUpdate.label}</a></p>}
               <div class="dp-case-links">
                 <a href={unreal.detail.href} data-ab-goal="project_open" data-ab-target={unreal.slug}>{unreal.detail.label}</a>
               </div>
